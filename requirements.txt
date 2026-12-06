@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+supabase
+google-genai
+fpdf2
+python-dotenv
+pydantic[email]
+email-validator
+bcrypt
+PyJWT
